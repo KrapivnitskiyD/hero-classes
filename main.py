@@ -24,16 +24,13 @@ def main():
     legolas.inventory.add_item(daggers)
     legolas.equip(daggers)
 
-    party = [aragorn, gandalf, legolas]
-    boss = Hero("Дракон Ігніс", hp=260, base_damage=35)
+    print(f"Вага рюкзака {aragorn.name}: {aragorn.inventory.current_weight()} / {aragorn.inventory.max_weight} кг")
+    print(f"Вага рюкзака {gandalf.name}: {gandalf.inventory.current_weight()} / {gandalf.inventory.max_weight} кг")
+    print(f"Вага рюкзака {legolas.name}: {legolas.inventory.current_weight()} / {legolas.inventory.max_weight} кг")
 
-    # Симуляція 2 раундів
-    for round_num in range(1, 3):
-        print(f"\n=== РАУНД {round_num} ===")
-        team_attack(party, boss)
-        if boss.is_alive():
-            print(f"\n--- Хід боса ({boss.name}) ---")
-            aragorn.take_damage(boss.base_damage)
+
+    # Сюди додайте об'єкти нових класів, яки ви створили у модулі items
+
 
 
 if __name__ == "__main__":
